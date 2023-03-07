@@ -6,3 +6,4 @@ sudo modprobe v4l2loopback
 ```console
 ls -1 /sys/devices/virtual/video4linux
 ```
+> Devicenr. für "videoX" = "X"
