@@ -1,6 +1,6 @@
 Es folgen mögliche oder tatsächlich aufgetretene Probleme während der Installation und Nutzung der Crazyflie, des AIDecks u.a.
 
-## Problem: Keine Installationen möglich
+__Problem__: Keine Installationen möglich
 ### Fehlermeldung: grub-pc not installed --> grub-efi-amd64(-signed) is not configured
 ### Lösung:
 ```console
