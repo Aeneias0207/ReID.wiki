@@ -1,13 +1,13 @@
 # Setup
-**@Vicon-PC:
+**@Vicon-PC**
 Vicon Tracker starten
 Minimale Anzahl an benötigten Objekten auswählen (darauf achten, dass Vicon 'LIVE' ist)
 
 Drohne mit Akku ausstatten
 
 # Drohnenflug
-**@Drohnen-PC:
-Drei Terminals öffnen jeweils mit dem Pfad
+**@Drohnen-PC**
+Drei Terminals öffnen jeweils mit dem Pfad:
 ```console
 cd /Dokumente/crazyswarm_reid_demo/crazyswarm
 ```
@@ -32,3 +32,18 @@ python3 reid_demo.py
 (Anstatt reid_demo.py beliebiges anderes Flugskript ausführen)
 
 # Aufnahme mit Drohne
+```console
+cd ~/Dokumente/NAME_DES_REPOS
+python3 ai_deck_connector.py
+```
+
+# Identifikation der Palettenklötzchen und Ausgabe als Video
+```console
+cd ~/Dokumente/NAME_DES_REPOS/aideck_palletid
+code .
+```
+
+Ändern des Ordnernamens im Skript
+```python
+VARIABEL='IRGENDWAS HIER REINKOPIEREN'
+```
