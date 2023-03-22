@@ -1,12 +1,12 @@
 # Setup
-## @Vicon-PC:
+**@Vicon-PC:
 Vicon Tracker starten
 Minimale Anzahl an benötigten Objekten auswählen (darauf achten, dass Vicon 'LIVE' ist)
 
 Drohne mit Akku ausstatten
 
 # Drohnenflug
-## @Drohnen-PC:
+**@Drohnen-PC:
 Drei Terminals öffnen jeweils mit dem Pfad
 ```console
 cd /Dokumente/crazyswarm_reid_demo/crazyswarm
