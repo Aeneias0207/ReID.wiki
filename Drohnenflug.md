@@ -11,7 +11,7 @@ Drei Terminals öffnen jeweils mit dem Pfad
 ```console
 cd /Dokumente/crazyswarm_reid_demo/crazyswarm
 ```
-__Terminal 1
+^^Terminal 1
 ```console
 
 . jump_to_scripts
