@@ -43,9 +43,8 @@ ergänzen***
 # Identifikation der Palettenklötzchen und Ausgabe als annotiertes Video
 ```console
 cd ~/Dokumente/NAME_DES_REPOS/re-id_starterpack/aideck_palletid
-code .
+
 ```
-@find_signature.py
 ```python
 VARIABLE = 'HIER_ORDNERNAMEN_EINFÜGEN'
 ```
