@@ -40,5 +40,5 @@ python3 ai_deck_connector.py
 # Identifikation der Palettenklötzchen und Ausgabe als annotiertes Video
 ```console
 conda activate torchreid
-cd ~/Dokumente/NAME_DES_REPOS/re-id_starterpack/aideck_palletid/find_signature.py
+python3 ~/Dokumente/NAME_DES_REPOS/re-id_starterpack/aideck_palletid/find_signature.py
 ```
