@@ -1,4 +1,4 @@
-*# Setup
+# Setup
 **@Vicon-PC**  
 * Vicon Tracker starten
 * Minimale Anzahl an benötigten Objekten auswählen (darauf achten, dass Vicon 'LIVE' ist)
