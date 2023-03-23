@@ -2,3 +2,4 @@
 2. Müssen noch keys eingegeben werden beim Aufruf von find_signature.py?
 2. ai_deck_converter.py ins Repo integrieren
 3. Dateipfade für Drohnenflug einfügen
+1. 
