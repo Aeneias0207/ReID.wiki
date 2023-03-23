@@ -36,8 +36,12 @@ python3 reid_calib.py
 cd ~/Dokumente/NAME_DES_REPOS
 python3 ai_deck_connector.py
 ```
+# Konversion in Video notwendig?
+***Im find_signature.py nachschauen ob Frederik auf Dartagnan bereits die find_signature.py umgeschrieben hat, also die Konversion der Bilder in ein Video mitaufgenommen hat. Ansonsten hier noch create_video.py
+ergänzen***
 
-# Identifikation der Palettenklötzchen und Ausgabe als Video
+
+# Identifikation der Palettenklötzchen und Ausgabe als annotiertes Video
 ```console
 cd ~/Dokumente/NAME_DES_REPOS/re-id_starterpack/aideck_palletid
 code .
