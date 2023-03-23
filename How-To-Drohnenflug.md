@@ -1,1 +1,0 @@
-Hier Anleitung für Einstellung der Objekte in ViconTracker, Start des  MQTT-Brokers, des Crazyswarm Servers sowie dem Start des Flugskripts einfügen.
