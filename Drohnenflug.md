@@ -27,9 +27,9 @@ python3 pyvicon/mqtt_broker.py
 **Terminal 3**
 ```console
 . jump_to_scripts.sh
-python3 reid_demo.py
+python3 reid_calib.py
 ```
-(Anstatt reid_demo.py beliebiges anderes Flugskript ausführen)
+(Anstatt reid_calib.py beliebiges anderes Flugskript ausführen, bspw. reid_demo.py)
 
 # Aufnahme mit Drohne
 ```console
