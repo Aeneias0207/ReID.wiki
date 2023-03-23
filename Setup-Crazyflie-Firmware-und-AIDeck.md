@@ -1,0 +1,32 @@
+Für detailliertes Tutorial siehe [Bitrcraze - Building and Flashing](https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/building-and-flashing/build/)
+
+# Installation der Toolchain
+Ubuntu 18.04
+```console
+sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
+sudo apt-get update
+sudo apt install gcc-arm-embedded
+```
+Ubuntu 20.04 & 22.04
+```console
+sudo apt-get install make gcc-arm-none-eabi
+```
+
+# Setup Crazyflie FW und AIDeck
+```console
+git clone https://github.com/bitcraze/crazyflie-firmware.git
+cd crazyflie-firmware
+make menuconfig
+	support AI Deck (enabled)
+		choose: Act as Access Point
+		Credentials for Access Point (WiFi ID and password)
+make
+cfloader flash cf2.bin stm32-fw -w radio://0/88/1M/E7E7E7E7XX
+```
+'radio://0/88/1M/E7E7E7E7XX', ist dem CFClient zu entnehmen.
+```console
+cfclient
+```
+XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
+
+
