@@ -46,7 +46,7 @@ code .
 ```python
 VARIABLE = 'HIER_ORDNERNAMEN_EINFÜGEN'
 ```
-`console
+```console
 conda activate torchreid
 python find_signature.py
-`
+```
