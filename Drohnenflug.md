@@ -5,7 +5,7 @@
 * Drohne mit Akku ausstatten
 
 # Drohnenflug
-**@Drohnen-PC**
+**@Drohnen-PC**  
 Drei Terminals öffnen jeweils mit dem Pfad:
 ```console
 cd /Dokumente/crazyswarm_reid_demo/crazyswarm
