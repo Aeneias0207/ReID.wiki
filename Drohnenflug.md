@@ -39,11 +39,14 @@ python3 ai_deck_connector.py
 
 # Identifikation der Palettenklötzchen und Ausgabe als Video
 ```console
-cd ~/Dokumente/NAME_DES_REPOS/aideck_palletid
+cd ~/Dokumente/NAME_DES_REPOS/re-id_starterpack/aideck_palletid
 code .
 ```
-
-Ändern des Ordnernamens im Skript
+@find_signature.py
 ```python
-VARIABEL='IRGENDWAS HIER REINKOPIEREN'
+VARIABLE = 'HIER_ORDNERNAMEN_EINFÜGEN'
 ```
+`console
+conda activate torchreid
+python find_signature.py
+`
