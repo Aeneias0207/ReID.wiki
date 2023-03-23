@@ -6,22 +6,22 @@
 
 # Drohnenflug
 **@Drohnen-PC**  
-Drei Terminals öffnen jeweils mit dem Pfad:
+Drei Terminals öffnen im folgenden Verzeichnis:
 ```console
 cd /Dokumente/crazyswarm_reid_demo/crazyswarm
-```
+```  
 **Terminal 1**
 ```console
 
 . jump_to_scripts
 python3 pyvicon/mqtt_broker.py
-```
+```  
 
 **Terminal 2**
 ```console
 . jump_to_scripts.sh
 . start_server_uncontrolled.sh
-```
+```  
 
 **Terminal 3**
 ```console
