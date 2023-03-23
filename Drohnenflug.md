@@ -12,17 +12,16 @@ cd /Dokumente/crazyswarm_reid_demo/crazyswarm
 ```  
 **Terminal 1**
 ```console
-
-. jump_to_scripts
+. jump_to_scripts.sh
 python3 pyvicon/mqtt_broker.py
 ```  
-
+  
 **Terminal 2**
 ```console
 . jump_to_scripts.sh
 . start_server_uncontrolled.sh
 ```  
-
+  
 **Terminal 3**
 ```console
 . jump_to_scripts.sh
@@ -31,24 +30,15 @@ python3 reid_calib.py
 (Anstatt reid_calib.py beliebiges anderes Flugskript ausführen, bspw. reid_demo.py)
 
 # Aufnahme mit Drohne
+**Terminal 4**
 ```console
-cd ~/Dokumente/NAME_DES_REPOS
+cd /Dokumente/crazyswarm_reid_demo/crazyswarm
+. jump_to_scripts.sh
 python3 ai_deck_connector.py
-```
-# Konversion in Video notwendig?
-***Im find_signature.py nachschauen ob Frederik auf Dartagnan bereits die find_signature.py umgeschrieben hat, also die Konversion der Bilder in ein Video mitaufgenommen hat. Ansonsten hier noch create_video.py
-ergänzen***
-
+```  
 
 # Identifikation der Palettenklötzchen und Ausgabe als annotiertes Video
 ```console
-cd ~/Dokumente/NAME_DES_REPOS/re-id_starterpack/aideck_palletid
-
-```
-```python
-VARIABLE = 'HIER_ORDNERNAMEN_EINFÜGEN'
-```
-```console
 conda activate torchreid
-python find_signature.py
+cd ~/Dokumente/NAME_DES_REPOS/re-id_starterpack/aideck_palletid/find_signature.py
 ```
