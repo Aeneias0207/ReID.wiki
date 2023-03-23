@@ -15,6 +15,7 @@ cd /Dokumente/crazyswarm_reid_demo/crazyswarm
 . jump_to_scripts.sh
 python3 pyvicon/mqtt_broker.py
 ```  
+Werden alle notwendigen "Positionen" vom MQTT-Broker übertragen?
   
 **Terminal 2**
 ```console
