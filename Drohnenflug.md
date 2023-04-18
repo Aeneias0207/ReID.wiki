@@ -1,8 +1,8 @@
 # Setup
 ### @Vicon-PC
-    * Vicon Tracker starten
-    * Minimale Anzahl an benötigten Objekten auswählen (darauf achten, dass Vicon 'LIVE' ist)
-* Drohne mit Akku ausstatten
+1. Vicon Tracker starten
+2. Minimale Anzahl an benötigten Objekten auswählen (darauf achten, dass Vicon 'LIVE' ist)
+Anschließend Drohne mit Akku ausstatten
 
 # Drohnenflug
 ### @Drohnen-PC  
