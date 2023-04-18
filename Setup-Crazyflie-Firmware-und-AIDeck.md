@@ -1,6 +1,6 @@
 Für ein detailliertes Tutorial siehe [Bitrcraze - Building and Flashing](https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/building-and-flashing/build/)
 
-# Installation der Toolchain
+## Installation der Toolchain
 Ubuntu 18.04
 ```console
 sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
@@ -12,7 +12,7 @@ Ubuntu 20.04 & 22.04
 sudo apt-get install make gcc-arm-none-eabi
 ```
 
-# Setup Crazyflie FW und AIDeck
+## Setup Crazyflie FW und AIDeck
 ```console
 git clone https://github.com/bitcraze/crazyflie-firmware.git
 cd crazyflie-firmware
