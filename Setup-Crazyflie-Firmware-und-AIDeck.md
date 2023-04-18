@@ -1,4 +1,4 @@
-Für detailliertes Tutorial siehe [Bitrcraze - Building and Flashing](https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/building-and-flashing/build/)
+Für ein detailliertes Tutorial siehe [Bitrcraze - Building and Flashing](https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/building-and-flashing/build/)
 
 # Installation der Toolchain
 Ubuntu 18.04
