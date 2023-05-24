@@ -1,6 +1,6 @@
 *Es folgen mögliche oder tatsächlich aufgetretene Probleme während der Installation und Nutzung der Crazyflie, des AIDecks u.a.*
 
-### Problem: Fehlermeldungen im Crazyswarm-Server-Terminal
+## Problem: Fehlermeldungen im Crazyswarm-Server-Terminal
 
 **Fehlermeldung:** Latency too high
 
