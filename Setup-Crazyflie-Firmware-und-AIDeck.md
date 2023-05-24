@@ -29,3 +29,10 @@ cfclient
 ```
 XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
 
+## Flashen des AIDecks
+- AIDeck mit Drohne verbinden
+- AIDeck mit JTAG-Connector an USB-Slot anschließen
+- weiter s. [README](https://github.com/bitcraze/aideck-gap8-bootloader#building)
+
+
+
