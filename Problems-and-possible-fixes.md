@@ -19,7 +19,9 @@ von Vicon gesendet und erhalten wird.
 
 =============================
 
-**Fehler:** AIDeck baut keine Verbindung zum WLAN auf
-**Fehlermeldung:** (Console tab cfclient) GAP8 init AP
-**Lösung:** Neu flashen des AIDecks (nicht der Drohne)
+**Fehler:** AIDeck baut keine Verbindung zum WLAN auf  
+
+**Fehlermeldung:** (Console tab cfclient) GAP8 init AP  
+
+**Lösung:** Neu flashen des AIDecks (nicht der Drohne)  
 --> gelöst wenn in Console tab ausgegeben wird: *CPX: ESP32: WIFI got ip: 192.168.2.XX*
