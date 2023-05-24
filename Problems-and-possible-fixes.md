@@ -17,7 +17,7 @@ von Vicon gesendet und erhalten wird.
 
 **Lösung:** Neustart der Drohne
 
-=============================
+## Andere Fehler(-meldungen)
 
 **Fehler:** AIDeck baut keine Verbindung zum WLAN auf  
 
@@ -25,3 +25,11 @@ von Vicon gesendet und erhalten wird.
 
 **Lösung:** Neu flashen des AIDecks (nicht der Drohne)  
 --> gelöst wenn in Console tab ausgegeben wird: *CPX: ESP32: WIFI got ip: 192.168.2.XX*
+
+=============================
+
+**Fehler:** Fehler beim flashen der Crazyflie-Firmware/ Flashen nicht erfolgreich/ Flash läuft nicht bis 100% durch
+**Fehlermeldung:** ---
+**Lösung:** 
+- Drohne in Bootloader versetzen (ausschalten, dann 3s Powerbutton drücken bis beide blauen Lichter an sind)
+- Im Verzeichnis der Firmware --> make cload
