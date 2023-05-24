@@ -29,7 +29,9 @@ von Vicon gesendet und erhalten wird.
 =============================
 
 **Fehler:** Fehler beim flashen der Crazyflie-Firmware/ Flashen nicht erfolgreich/ Flash läuft nicht bis 100% durch
+
 **Fehlermeldung:** ---
+
 **Lösung:** 
 - Drohne in Bootloader versetzen (ausschalten, dann 3s Powerbutton drücken bis beide blauen Lichter an sind)
 - Im Verzeichnis der Firmware --> make cload
