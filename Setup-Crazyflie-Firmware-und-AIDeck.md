@@ -29,4 +29,3 @@ cfclient
 ```
 XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
 
-
