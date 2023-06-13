@@ -43,10 +43,10 @@ XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
     - VORSICHT: When building and flashing the dockerfile (docker run command) try 'bitcraze/builder' else use 'bitcraze/aideck'
 
 
-->BILD EINFÜGEN<-
-2. GAP8 Bootloader flashen
-    - JTAG mit GAP8 JTAG verbinden
-    - [AIDeck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)
+->BILD EINFÜGEN<-  
+2. GAP8 Bootloader flashen  
+    - JTAG mit GAP8 JTAG verbinden  
+    - [AIDeck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)  
     - VORSICHT: When building and flashing the dockerfile (docker run command) try 'bitcraze/builder' else use 'bitcraze/aideck'
 
 3. wifi image streamer 
