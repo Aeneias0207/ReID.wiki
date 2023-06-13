@@ -48,7 +48,7 @@ XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
     - [AIDeck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)
 	
 3. wifi image streamer 
-	- github.com/bitcraze/aideck-gap8-examples/releases
+    - github.com/bitcraze/aideck-gap8-examples/releases
 	--> aideck_wifi_dingenskirchens.bin
 	- bitcraze.io/documentation/tutorials/getting-started-with-aideck
 
