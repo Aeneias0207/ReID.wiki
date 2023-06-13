@@ -49,9 +49,7 @@ XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
     - [AIDeck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)  
     - VORSICHT: When building and flashing the dockerfile (docker run command) try 'bitcraze/builder' else use 'bitcraze/aideck'
 
-3. wifi image streamer 
-    - github.com/bitcraze/aideck-gap8-examples/releases
-	--> aideck_wifi_dingenskirchens.bin
-	- bitcraze.io/documentation/tutorials/getting-started-with-aideck
+3. wifi image streamer (getting images from the camera to the socket)
+    - [Guide WiFi Image Streamer](https://www.bitcraze.io/documentation/repository/aideck-gap8-examples/master/simple-examples/wifi-streamer/#building-and-flashing-the-example)
 
 
