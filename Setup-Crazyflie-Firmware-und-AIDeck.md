@@ -39,13 +39,13 @@ XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
 ->BILD EINFÜGEN<-
 1. ESP flashen
 	- JTAG mit NINA JTAG verbinden
-	- gtihub.com/bitcraze/aideck-esp-firmware
+        - [AIDeck ESP Firmwar](https://github.com/bitcraze/aideck-esp-firmware)
 
 
 ->BILD EINFÜGEN<-
 2. GAP8 Bootloader flashen
 	- JTAG mit GAP8 JTAG verbinden
-	- gtihub.com/bitcraze/aideck-gap8-bootloader
+	- [AIDeck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)
 	
 3. wifi image streamer 
 	- github.com/bitcraze/aideck-gap8-examples/releases
