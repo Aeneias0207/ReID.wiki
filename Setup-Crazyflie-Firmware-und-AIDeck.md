@@ -36,18 +36,18 @@ XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
 
 ## Neuinbetriebnahme AIDeck/Zurücksetzen
 
-->BILD EINFÜGEN<-
+![Connect NINA JTAG](https://github.com/Aeneias0207/ReID/blob/main/documentation/images/IMG-20230524-WA0000.jpg)
 1. ESP flashen
     - JTAG mit NINA JTAG verbinden
     - [AIDeck ESP Firmware](https://github.com/bitcraze/aideck-esp-firmware)
     - VORSICHT: When building and flashing the dockerfile (docker run command) try 'bitcraze/builder' else use 'bitcraze/aideck'
 
 
-->BILD EINFÜGEN<-  
+![Connect GAP8 JTAG](https://github.com/Aeneias0207/ReID/blob/main/documentation/images/IMG-20230524-WA0001.jpg)
 2. GAP8 Bootloader flashen  
     - JTAG mit GAP8 JTAG verbinden  
     - [AIDeck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)  
-    - VORSICHT: When building and flashing the dockerfile (docker run command) try 'bitcraze/builder' else use 'bitcraze/aideck'
+    - VORSICHT: When building and flashing the dockerfile (docker run command) try 'bitcraze/builder' else use 'bitcraze/aideck'  
 
 3. wifi image streamer (getting images from the camera to the socket)
     - [Guide WiFi Image Streamer](https://www.bitcraze.io/documentation/repository/aideck-gap8-examples/master/simple-examples/wifi-streamer/#building-and-flashing-the-example)
