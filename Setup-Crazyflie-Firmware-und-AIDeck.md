@@ -39,7 +39,7 @@ XX ist, normalerweise, die ID der Drohne im Hexadezimalsystem.
 ->BILD EINFÜGEN<-
 1. ESP flashen
 	- JTAG mit NINA JTAG verbinden
-        - [AIDeck ESP Firmwar](https://github.com/bitcraze/aideck-esp-firmware)
+        - [AIDeck ESP Firmware](https://github.com/bitcraze/aideck-esp-firmware)
 
 
 ->BILD EINFÜGEN<-
