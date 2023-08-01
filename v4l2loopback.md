@@ -1,7 +1,9 @@
 ## Installation
+```console
 git clone https://github.com/umlaeute/v4l2loopback
 make && sudo make install
 sudo depmod -a
+```
 
 ## Ausführen
 ```console
