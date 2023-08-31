@@ -1,4 +1,4 @@
-# Git Repos:
+### Git Repos:
 * [AI deck ESP Firmware Git](https://github.com/bitcraze/aideck-esp-firmware)
 
 * [AI deck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)  
