@@ -1,6 +1,7 @@
-[AI deck ESP Firmware Git](https://github.com/bitcraze/aideck-esp-firmware)
+# Git Repos:
+* [AI deck ESP Firmware Git](https://github.com/bitcraze/aideck-esp-firmware)
 
-[AI deck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)
+* [AI deck GAP8 Bootloader](https://github.com/bitcraze/aideck-gap8-bootloader)  
 
 [Getting started with the AI deck](https://www.bitcraze.io/documentation/tutorials/getting-started-with-aideck/)
 * [Gap8 bootloader](https://www.bitcraze.io/documentation/tutorials/getting-started-with-aideck/#gap8-bootloader)
